@@ -45,8 +45,8 @@ Durante a execução deste laboratório e análise da arquitetura, os seguintes 
 
 ---
 
-* **GitHub:** [@seu-usuario](https://github.com/octaviofreire)
-* **LinkedIn:** [Seu Nome Profissional](https://www.linkedin.com/in/octávio-freire-8aa79a327/)
+* **GitHub:** [@octaviofreire](https://github.com/octaviofreire)
+* **LinkedIn:** [Octavio Freire Lima](https://www.linkedin.com/in/octávio-freire-8aa79a327/)
 
 ---
 *Este projeto faz parte do portfólio pessoal construído durante os estudos nos bootcamps de tecnologia da DIO.*
